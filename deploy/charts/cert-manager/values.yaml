@@ -503,7 +503,7 @@ prometheus:
   # mutually exclusive. Enabling both will result in an error.
   enabled: true
 
-  servicemonitor:
+  serviceMonitor:
     # Create a ServiceMonitor to add cert-manager to Prometheus.
     enabled: false
 
